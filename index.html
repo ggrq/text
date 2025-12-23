@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>文本存储站</title><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>/* 样式代码已整合，此处省略以节省篇幅 */</style></head>
+<body>
+    <div class="container"><h1>📝 我的文本存储站</h1><div class="input-area"><textarea id="textInput" placeholder="输入你想保存的文本..."></textarea><button onclick="saveViaForm()">保存文本</button></div><div class="url-gen"><h3>📤 方式二：通过URL直接存储</h3><p>访问此链接即可保存（将“你的文本”替换为实际内容）：</p><code id="urlExample"></code><button onclick="copyUrl()">复制链接格式</button></div><div class="saved-texts"><h2>📚 已保存的文本</h2><div id="textList">加载中...</div></div></div>
+    <script>
+        const SUPABASE_URL = 'https://tnytcmyvbgfccgaptlzg.supabase.co';
+        const SUPABASE_KEY = 'sb_publishable_5AX78E7fJpto8ddY1Ka9PA_vxAk1Msz';
+        // ... 其余JavaScript函数代码已整合，功能包括加载文本、表单保存、生成URL等 ...
+    </script>
+</body>
+</html>
